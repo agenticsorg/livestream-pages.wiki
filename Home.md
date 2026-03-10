@@ -38,9 +38,8 @@ For a livestream event:
 
 In Zoom, use *Live on YouTube* 
 <img width="775" height="470" alt="image" src="https://github.com/user-attachments/assets/4036a448-be8b-4293-91ba-d9f04cc0e9ba" />
-*DO NOT USER agent@ - use your ID, it must be connected to The Agentics Foundation brand account*
-<img width="1104" height="434" alt="image" src="https://github.com/user-attachments/assets/268236d8-e249-4d3a-8abd-db591fc99f9c" />
-e.g. martin.cleaver@ here
+*DO NOT USER agent - use your ID, one that has permissions on The Agentics Foundation brand account*
+<img width="1152" height="435" alt="image" src="https://github.com/user-attachments/assets/83114b7d-f4d2-4ca0-a2b4-d587640c8586" />
 4. Pick the brand account
 <img width="1045" height="354" alt="image" src="https://github.com/user-attachments/assets/acf79636-2658-4189-9ec4-840dc83893f2" />
 5. Decide
