@@ -21,6 +21,14 @@ Recorder Workflow
 *DO NOT USER agent@ - use your ID, it must be connected to The Agentics Foundation brand account*
 <img width="1104" height="434" alt="image" src="https://github.com/user-attachments/assets/268236d8-e249-4d3a-8abd-db591fc99f9c" />
 e.g. martin.cleaver@ here
+4. Pick the brand account
+<img width="1045" height="354" alt="image" src="https://github.com/user-attachments/assets/acf79636-2658-4189-9ec4-840dc83893f2" />
+5. Decide
+<img width="965" height="674" alt="image" src="https://github.com/user-attachments/assets/ecee0c93-10ab-4c01-b068-6f834672ea65" />
+
+Note:
+You cannot use agent user
+<img width="434" height="92" alt="image" src="https://github.com/user-attachments/assets/02f08309-9be8-4c40-b27d-6d020cf42fa1" />
 
 
 ------
