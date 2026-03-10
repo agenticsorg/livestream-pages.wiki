@@ -41,7 +41,8 @@ In Zoom, use *Live on YouTube*
 *DO NOT USER agent - use your ID, one that has permissions on The Agentics Foundation brand account*
 <img width="1152" height="435" alt="image" src="https://github.com/user-attachments/assets/83114b7d-f4d2-4ca0-a2b4-d587640c8586" />
 4. Pick the brand account
-<img width="1045" height="354" alt="image" src="https://github.com/user-attachments/assets/acf79636-2658-4189-9ec4-840dc83893f2" />
+<img width="1045" height="324" alt="image" src="https://github.com/user-attachments/assets/04afdfef-4fc1-4ce7-99b4-a2314f0e9c9d" />
+
 5. Decide
 <img width="965" height="674" alt="image" src="https://github.com/user-attachments/assets/ecee0c93-10ab-4c01-b068-6f834672ea65" />
 
