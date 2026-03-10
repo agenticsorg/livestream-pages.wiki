@@ -11,17 +11,21 @@ The page allows visitors to:
 * join a meeting (Zoom / Meet) when applicable
 * access the Agentics site and admin tools
 
-The design intentionally separates **configuration from page logic** so operators can change event settings without modifying the page layout.
 
-Video-person Workflow
 
+## TL;DR:
+* Run Zoom, get the meeting link, broadcast to YouTube, get the stream ID, add both to `config.js`
+* Commit to github pages
+* Get people to look at livestream.agentics.org
+
+
+## Video-person Workflow 
 1. Start the Zoom
 ### Add the meeting link to `config.js`
 
 ```javascript
 const MEETING_URL = "https://zoom.us/j/...";
 ```
-
 
 
 ------
@@ -71,11 +75,6 @@ const VIDEO_ID_DEFAULT = "abc123XYZ";
 
 
 ### 5. Commit and push
-
-```
-git commit
-git push
-```
 
 The livestream page will immediately update.
 
