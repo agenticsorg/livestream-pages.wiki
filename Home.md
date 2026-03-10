@@ -16,9 +16,9 @@ The design intentionally separates **configuration from page logic** so operator
 Recorder Workflow
 
 1. Start the Zoom
-2. Broadcast to YouTube 
+2. Broadcast to YouTube, *Live on YouTube* 
 <img width="775" height="470" alt="image" src="https://github.com/user-attachments/assets/4036a448-be8b-4293-91ba-d9f04cc0e9ba" />
-
+*One of your IDs must be connected to The Agentics Foundation*
 
 
 ------
