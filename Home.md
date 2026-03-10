@@ -13,6 +13,15 @@ The page allows visitors to:
 
 The design intentionally separates **configuration from page logic** so operators can change event settings without modifying the page layout.
 
+Recorder Workflow
+
+1. Start the Zoom
+2. Broadcast to YouTube 
+<img width="775" height="470" alt="image" src="https://github.com/user-attachments/assets/4036a448-be8b-4293-91ba-d9f04cc0e9ba" />
+
+
+
+------
 
 # Operator Workflow
 
