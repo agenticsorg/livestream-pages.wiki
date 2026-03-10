@@ -13,10 +13,26 @@ The page allows visitors to:
 
 The design intentionally separates **configuration from page logic** so operators can change event settings without modifying the page layout.
 
-Recorder Workflow
+Video-person Workflow
 
 1. Start the Zoom
-2. Broadcast to YouTube, *Live on YouTube* 
+### Add the meeting link to `config.js`
+
+```javascript
+const MEETING_URL = "https://zoom.us/j/...";
+```
+
+
+
+------
+
+# Operator Workflow
+
+For a livestream event:
+
+### 1. Create the YouTube livestream
+
+In Zoom, use *Live on YouTube* 
 <img width="775" height="470" alt="image" src="https://github.com/user-attachments/assets/4036a448-be8b-4293-91ba-d9f04cc0e9ba" />
 *DO NOT USER agent@ - use your ID, it must be connected to The Agentics Foundation brand account*
 <img width="1104" height="434" alt="image" src="https://github.com/user-attachments/assets/268236d8-e249-4d3a-8abd-db591fc99f9c" />
@@ -29,17 +45,6 @@ e.g. martin.cleaver@ here
 Note:
 You cannot use agent user
 <img width="434" height="92" alt="image" src="https://github.com/user-attachments/assets/02f08309-9be8-4c40-b27d-6d020cf42fa1" />
-
-
-------
-
-# Operator Workflow
-
-For a livestream event:
-
-### 1. Create the YouTube livestream
-
-In YouTube Studio create the broadcast.
 
 ### 2. Copy the video ID
 
@@ -63,11 +68,7 @@ Change:
 const VIDEO_ID_DEFAULT = "abc123XYZ";
 ```
 
-### 4. (Optional) add a meeting link
 
-```javascript
-const MEETING_URL = "https://zoom.us/j/...";
-```
 
 ### 5. Commit and push
 
