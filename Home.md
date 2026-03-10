@@ -18,7 +18,9 @@ Recorder Workflow
 1. Start the Zoom
 2. Broadcast to YouTube, *Live on YouTube* 
 <img width="775" height="470" alt="image" src="https://github.com/user-attachments/assets/4036a448-be8b-4293-91ba-d9f04cc0e9ba" />
-*One of your IDs must be connected to The Agentics Foundation*
+*DO NOT USER agent@ - use your ID, it must be connected to The Agentics Foundation brand account*
+<img width="1104" height="434" alt="image" src="https://github.com/user-attachments/assets/268236d8-e249-4d3a-8abd-db591fc99f9c" />
+e.g. martin.cleaver@ here
 
 
 ------
